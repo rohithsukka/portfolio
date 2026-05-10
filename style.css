@@ -1417,85 +1417,6 @@ body {
     gap: var(--space-16);
 }
 
-/* Resume Section */
-.resume {
-    padding: var(--space-32) 0;
-    background-color: var(--color-background);
-}
-
-.resume-content {
-    display: grid;
-    grid-template-columns: minmax(280px, 0.95fr) minmax(0, 1.25fr);
-    gap: var(--space-24);
-    align-items: stretch;
-}
-
-.resume-card,
-.resume-preview {
-    background: var(--color-secondary);
-    border-radius: var(--radius-md);
-    border: 1px solid var(--color-card-border);
-    box-shadow: var(--shadow-sm);
-}
-
-.resume-card {
-    padding: var(--space-24);
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-16);
-}
-
-.resume-card h3 {
-    color: var(--color-primary);
-    font-size: var(--font-size-2xl);
-}
-
-.resume-card p {
-    color: var(--color-text-secondary);
-    margin-bottom: 0;
-    line-height: var(--line-height-normal);
-}
-
-.resume-highlights {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-12);
-}
-
-.resume-highlight {
-    display: flex;
-    align-items: flex-start;
-    gap: var(--space-12);
-    color: var(--color-text-secondary);
-    line-height: var(--line-height-normal);
-}
-
-.resume-highlight i {
-    color: var(--color-primary);
-    margin-top: 3px;
-}
-
-.resume-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-12);
-    margin-top: auto;
-}
-
-.resume-preview {
-    overflow: hidden;
-    min-height: 700px;
-}
-
-.resume-frame {
-    width: 100%;
-    height: 100%;
-    min-height: 700px;
-    border: 0;
-    display: block;
-    background: var(--color-surface);
-}
-
 .project-card {
     background: var(--color-secondary);
     border-radius: var(--radius-md);
@@ -1824,10 +1745,6 @@ body {
         gap: var(--space-16);
     }
 
-    .resume-content {
-        grid-template-columns: 1fr;
-    }
-    
     .achievements {
         grid-template-columns: 1fr;
     }
@@ -1926,19 +1843,6 @@ body {
         grid-template-columns: 1fr;
     }
 
-    .resume-card,
-    .resume-preview {
-        padding: var(--space-16);
-    }
-
-    .resume-preview {
-        min-height: 520px;
-    }
-
-    .resume-frame {
-        min-height: 520px;
-    }
-    
     .skill-category {
         padding: var(--space-12);
     }
@@ -1962,11 +1866,6 @@ body {
         align-items: stretch;
     }
 
-    .resume-actions {
-        flex-direction: column;
-        align-items: stretch;
-    }
-    
     .btn {
         padding: var(--space-8) var(--space-16);
         font-size: var(--font-size-sm);
